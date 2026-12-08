@@ -31,12 +31,12 @@ Team 201, the Irri-gators, set out to design a home improvement device for a use
 For the "Garden Buddy" project, I was tasked with designing the light sensor subsystem for the device. I followed the design process to create a well-researched and effective design, incorporating numerous feedback iterations, and adhering to manufacturing requirements to get a PCB manufactured, populated, and tested. 
 <br>
 
-- To see the block diagram, which lays out the general idea of my PCB, visit the ["Block Diagram"](https://jacob-alger.github.io/01-Block-Diagram/Block-Diagram/) page of the datasheet.
-- To see how I selected components for my system, visit the ["Component Selection"](https://jacob-alger.github.io/02-Component-Selection/Component-Selection/) page of the datasheet.
-- To see the bill of materials for my PCB design, visit the ["BOM"](https://jacob-alger.github.io/03-BOM/BOM/) page of the datasheet.
-- To see my schematic of this subsystem, created in KiCad, visit the ["Schematic"](https://jacob-alger.github.io/04-Schematic/schematic/) page of the datasheet.
-- To see the power budget of my schematic, and verify it should run, visit the ["Power Budget"](https://jacob-alger.github.io/05-Power-Budget/Power-Budget/) page of the datasheet.
-- To see my PCB design and functionality, visit the ["PCB"](https://jacob-alger.github.io/06-PCB/PCB/) page of the datasheet.
-- To see the code that was programmed to the Curiosity Nano microcontroller, visit the ["Microcontroller Code"](https://jacob-alger.github.io/07-Microcontroller-Code/Microcontroller-Code/) page of the datasheet.
-- To hear what parts of my hardware I would redesign if I were to redo this project, visit the ["Hardware V2.0"](https://jacob-alger.github.io/08-Hardware-V2.0/Hardware-V2/) page of the datasheet.
-- To access all the resources of my entire project, which can also be found on their relevant pages, visit the ["Resources"](https://jacob-alger.github.io/09-Resources/Resources/) page of the datasheet.
+- To see the block diagram, which lays out the general idea of my PCB, visit the ["Block Diagram"](https://jealger-alger.github.io/Jacob-Alger.github.io/01-Block-Diagram/Block-Diagram/) page of the datasheet.
+- To see how I selected components for my system, visit the ["Component Selection"](https://jealger-alger.github.io/Jacob-Alger.github.io/02-Component-Selection/Component-Selection/) page of the datasheet.
+- To see the bill of materials for my PCB design, visit the ["BOM"](https://jealger-alger.github.io/Jacob-Alger.github.io/03-BOM/BOM/) page of the datasheet.
+- To see my schematic of this subsystem, created in KiCad, visit the ["Schematic"](https://jealger-alger.github.io/Jacob-Alger.github.io/04-Schematic/schematic/) page of the datasheet.
+- To see the power budget of my schematic, and verify it should run, visit the ["Power Budget"](https://jealger-alger.github.io/Jacob-Alger.github.io/05-Power-Budget/Power-Budget/) page of the datasheet.
+- To see my PCB design and functionality, visit the ["PCB"](https://jealger-alger.github.io/Jacob-Alger.github.io/06-PCB/PCB/) page of the datasheet.
+- To see the code that was programmed to the Curiosity Nano microcontroller, visit the ["Microcontroller Code"](https://jealger-alger.github.io/Jacob-Alger.github.io/07-Microcontroller-Code/Microcontroller-Code/) page of the datasheet.
+- To hear what parts of my hardware I would redesign if I were to redo this project, visit the ["Hardware V2.0"](https://jealger-alger.github.io/Jacob-Alger.github.io/08-Hardware-V2.0/Hardware-V2/) page of the datasheet.
+- To access all the resources of my entire project, which can also be found on their relevant pages, visit the ["Resources"](https://jealger-alger.github.io/Jacob-Alger.github.io/09-Resources/Resources/) page of the datasheet.
